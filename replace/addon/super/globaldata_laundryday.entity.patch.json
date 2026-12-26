@@ -11,24 +11,60 @@
 					"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
 					"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
 					"properties": {
-						"m_eActorType": { "type": "EActorType", "value": "eAT_Hitman" },
-						"m_eSoundFootwearType": { "type": "EHM5SoundFootwearType", "value": "EFWT_BAREFOOT" },
-						"m_aCharSets": { "type": "TArray<SEntityTemplateReference>", "value": ["feed4e622fea95d9"] },
-						"m_sId": { "type": "ZGuid", "value": "9adf8921-bb75-4318-b5ea-5913940ed5a6" },
-						"m_bCanCallForHelp": { "type": "bool", "value": true },
-						"m_sCommonName": { "type": "ZString", "value": "CHAR_Global_Hero_LaundryDay_M" },
-						"m_sTitle": { "type": "ZString", "value": "Laundry Day" },
-						"m_eOutfitAICategory": { "type": "EOutfitAICategory", "value": "OAC_Fallback" },
+						"m_eActorType": {
+							"type": "EActorType",
+							"value": "eAT_Hitman"
+						},
+						"m_eSoundFootwearType": {
+							"type": "EHM5SoundFootwearType",
+							"value": "EFWT_BAREFOOT"
+						},
+						"m_aCharSets": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["feed4e622fea95d9"]
+						},
+						"m_sId": {
+							"type": "ZGuid",
+							"value": "9adf8921-bb75-4318-b5ea-5913940ed5a6"
+						},
+						"m_bCanCallForHelp": {
+							"type": "bool",
+							"value": true
+						},
+						"m_sCommonName": {
+							"type": "ZString",
+							"value": "CHAR_Global_Hero_LaundryDay_M"
+						},
+						"m_sTitle": {
+							"type": "ZString",
+							"value": "Laundry Day"
+						},
+						"m_eOutfitAICategory": {
+							"type": "EOutfitAICategory",
+							"value": "OAC_Fallback"
+						},
 						"m_rNameTextResource": {
 							"type": "ZRuntimeResourceID",
-							"value": { "resource": "00FBD9F1BABF93F5", "type": "normal" }
+							"value": {
+								"resource": "00FBD9F1BABF93F5",
+								"type": "normal"
+							}
 						},
 						"m_rDescriptionTextResource": {
 							"type": "ZRuntimeResourceID",
-							"value": { "resource": "003840CD4676E634", "type": "normal" }
+							"value": {
+								"resource": "003840CD4676E634",
+								"type": "normal"
+							}
 						},
-						"m_bHeroDisguiseAvailable": { "type": "bool", "value": true },
-						"m_bIsHitmanSuit": { "type": "bool", "value": true }
+						"m_bHeroDisguiseAvailable": {
+							"type": "bool",
+							"value": true
+						},
+						"m_bIsHitmanSuit": {
+							"type": "bool",
+							"value": true
+						}
 					}
 				}
 			]
@@ -71,7 +107,10 @@
 					"factory": "[assembly:/_pro/design/actor/profession.template?/prof_hero_signaturesuit.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_hero_signaturesuit.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["feed2016c1f7c894"] }
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["feed2016c1f7c894"]
+						}
 					}
 				}
 			]
@@ -84,7 +123,12 @@
 					"name": "KeywordEntity_FOLEY_SUIT47",
 					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entityblueprint",
-					"properties": { "m_rHolder": { "type": "SEntityTemplateReference", "value": "feed2016c1f7c894" } }
+					"properties": {
+						"m_rHolder": {
+							"type": "SEntityTemplateReference",
+							"value": "feed2016c1f7c894"
+						}
+					}
 				}
 			]
 		},
@@ -97,7 +141,10 @@
 					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entitytype",
 					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entityblueprint",
 					"properties": {
-						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["feed2016c1f7c894"] }
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["feed2016c1f7c894"]
+						}
 					}
 				}
 			]

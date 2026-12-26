@@ -8,7 +8,12 @@
 				{
 					"PatchPropertyValue": [
 						"m_eSoundFootwearType",
-						{ "Set": { "type": "EHM5SoundFootwearType", "value": "EFWT_BAREFOOT" } },
+						{
+							"Set": {
+								"type": "EHM5SoundFootwearType",
+								"value": "EFWT_BAREFOOT"
+							}
+						},
 						false
 					]
 				}
@@ -20,14 +25,29 @@
 				{
 					"PatchPropertyValue": [
 						"m_eOutfitAICategory",
-						{ "Set": { "type": "EOutfitAICategory", "value": "OAC_Fallback" } },
+						{
+							"Set": {
+								"type": "EOutfitAICategory",
+								"value": "OAC_Fallback"
+							}
+						},
 						false
 					]
 				}
 			]
 		},
-		{ "PatchEntity": ["2e6a3c3f7fb61a99", { "SetFactory": "002A569D2415E84A" }] },
-		{ "PatchEntity": ["2e6a3c3f7fb61a99", { "SetBlueprint": "00D809115FFBA668" }] }
+		{
+			"PatchEntity": [
+				"2e6a3c3f7fb61a99",
+				{ "SetFactory": "002A569D2415E84A" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"2e6a3c3f7fb61a99",
+				{ "SetBlueprint": "00D809115FFBA668" }
+			]
+		}
 	],
 	"patchVersion": 7
 }

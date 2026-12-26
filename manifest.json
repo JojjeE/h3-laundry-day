@@ -3,11 +3,15 @@
 	"name": "Laundry Day",
 	"description": "Listen, sometimes you just forget to do laundry before going out assassinating. Install it for Peacock or replace a casual suit of your choice.",
 	"authors": ["Jojje"],
-	"version": "1.3.0",
-	"frameworkVersion": "3.0.0-rc.6",
+	"version": "2.0.0",
+	"frameworkVersion": "3.0.5",
 	"url": "https://github.com/JojjeE/h3-laundry-day",
-	"conditions": { "supportedGames": ["h3"] },
-	"data": { "contentFolders": ["base"] },
+	"conditions": {
+		"supportedGames": ["h3"]
+	},
+	"data": {
+		"contentFolders": ["base"]
+	},
 	"options": [
 		{
 			"id": "ld-install",
@@ -169,12 +173,16 @@
 				{
 					"id": "ld-variant-tanktop",
 					"name": "Tanktop",
-					"data": { "contentFolders": ["variant/tanktop"] }
+					"data": {
+						"contentFolders": ["variant/tanktop"]
+					}
 				},
 				{
 					"id": "ld-variant-notanktop",
 					"name": "No tanktop",
-					"data": { "contentFolders": ["variant/notanktop"] }
+					"data": {
+						"contentFolders": ["variant/notanktop"]
+					}
 				}
 			]
 		}
